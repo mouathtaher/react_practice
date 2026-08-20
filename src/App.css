@@ -1,0 +1,378 @@
+/* =========================
+   General
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+
+/* =========================
+   App
+========================= */
+
+.app {
+  min-height: 100vh;
+}
+
+
+/* =========================
+   Header
+========================= */
+
+.header {
+  background: #111827;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-size: 2.2rem;
+}
+
+.header p {
+  margin: 0;
+  color: #d1d5db;
+  font-size: 1.05rem;
+}
+
+
+/* =========================
+   Container
+========================= */
+
+.container {
+  width: min(1200px, 92%);
+  margin: auto;
+  padding: 30px 0 50px;
+}
+
+
+/* =========================
+   Filters
+========================= */
+
+.filters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.search-input,
+.genre-select {
+  padding: 13px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  font-size: 1rem;
+}
+
+.search-input {
+  flex: 1;
+}
+
+.search-input:focus,
+.genre-select:focus {
+  outline: none;
+  border-color: #111827;
+}
+
+.clear-button {
+  padding: 13px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #6b7280;
+  color: white;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.clear-button:hover {
+  background: #4b5563;
+}
+
+
+/* =========================
+   Movie Counter
+========================= */
+
+.movie-count {
+  margin: 10px 0 25px;
+  font-size: 1.3rem;
+}
+
+
+/* =========================
+   Add Movie
+========================= */
+
+.add-movie-section {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 35px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.add-movie-section h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.movie-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+  gap: 12px;
+}
+
+.movie-form input,
+.movie-form select {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.movie-form input:focus,
+.movie-form select:focus {
+  outline: none;
+  border-color: #111827;
+}
+
+.add-button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #111827;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-button:hover {
+  background: #374151;
+}
+
+
+/* =========================
+   Movie List
+========================= */
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+
+/* =========================
+   Movie Card
+========================= */
+
+.movie-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-3px);
+}
+
+.movie-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.movie-card h2 {
+  margin: 0 0 15px;
+  font-size: 1.3rem;
+}
+
+.favorite-icon {
+  font-size: 1.2rem;
+}
+
+.movie-card p {
+  margin: 8px 0;
+}
+
+.movie-genre,
+.movie-year {
+  color: #4b5563;
+}
+
+.movie-rating {
+  font-weight: bold;
+}
+
+
+/* =========================
+   Details
+========================= */
+
+.movie-details {
+  margin-top: 18px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f3f4f6;
+}
+
+.movie-details p {
+  margin: 6px 0;
+}
+
+
+/* =========================
+   Buttons
+========================= */
+
+.movie-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.movie-actions button {
+  border: none;
+  padding: 9px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.details-button {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.details-button:hover {
+  background: #d1d5db;
+}
+
+.favorite-button {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.favorite-button:hover {
+  background: #fde68a;
+}
+
+.delete-button {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.delete-button:hover {
+  background: #fecaca;
+}
+
+
+/* =========================
+   No Movies
+========================= */
+
+.no-movies {
+  background: white;
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 14px;
+}
+
+.no-movies h2 {
+  margin-top: 0;
+}
+
+
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 900px) {
+
+  .movie-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .movie-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .add-button {
+    grid-column: span 2;
+  }
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 600px) {
+
+  .header {
+    padding: 30px 15px;
+  }
+
+  .header h1 {
+    font-size: 1.7rem;
+  }
+
+  .container {
+    width: 94%;
+    padding-top: 20px;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input,
+  .genre-select,
+  .clear-button {
+    width: 100%;
+  }
+
+  .movie-list {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-form {
+    grid-template-columns: 1fr;
+  }
+
+  .add-button {
+    grid-column: auto;
+  }
+
+  .movie-actions {
+    flex-direction: column;
+  }
+
+  .movie-actions button {
+    width: 100%;
+  }
+}
